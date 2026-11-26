@@ -8,3 +8,4 @@ AllowShortFunctionsOnASingleLine: All
 AllowShortLambdasOnASingleLine: All
 AllowShortLoopsOnASingleLine: true
 SpacesBeforeTrailingComments: 2
+BreakTemplateDeclarations: Yes
