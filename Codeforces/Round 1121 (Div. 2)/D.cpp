@@ -36,11 +36,6 @@ void solve() {
     int n;
     cin >> n;
 
-    if (n == 1) {
-        cout << "1" << '\n';
-        return;
-    }
-
     string s(n, '0');
 
     int q = (n + 1) / 3;
