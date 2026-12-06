@@ -6,15 +6,16 @@
       "command": "g++",
       "args": [
         "-fdiagnostics-color=always",
+        "-std=gnu++23",
+        "-D_GLIBCXX_ASSERTIONS",
+        "-fsanitize=address,undefined",
+        "-DLOCAL",
+        "-I${env:HOME}/.cache/pch",
+        "-Wall",
         "-g",
         "${file}",
         "-o",
-        "${fileDirname}/${fileBasenameNoExtension}.out",
-        "-Wall",
-        "-std=gnu++23",
-        "-D_GLIBCXX_DEBUG",
-        "-DLOCAL",
-        "-I${env:HOME}/.cache/pch"
+        "${fileDirname}/${fileBasenameNoExtension}.out"
       ],
       "options": {
         "cwd": "${fileDirname}"
@@ -31,15 +32,16 @@
       "command": "g++-16",
       "args": [
         "-fdiagnostics-color=always",
+        "-std=gnu++23",
+        "-D_GLIBCXX_ASSERTIONS",
+        "-fsanitize=address,undefined",
+        "-DLOCAL",
+        "-I${env:HOME}/.cache/pch",
+        "-Wall",
         "-g",
         "${file}",
         "-o",
-        "${fileDirname}/${fileBasenameNoExtension}.out",
-        "-Wall",
-        "-std=gnu++23",
-        "-D_GLIBCXX_DEBUG",
-        "-DLOCAL",
-        "-I${env:HOME}/.cache/pch"
+        "${fileDirname}/${fileBasenameNoExtension}.out"
       ],
       "options": {
         "cwd": "${fileDirname}"

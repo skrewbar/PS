@@ -45,6 +45,14 @@
       "request": "launch",
       "program": "${fileDirname}/${fileBasenameNoExtension}.out",
       "cwd": "${fileDirname}"
+    },
+    {
+      "name": "(codelldb) Debug with in.txt",
+      "type": "codelldb",
+      "request": "launch",
+      "program": "${fileDirname}/${fileBasenameNoExtension}.out",
+      "cwd": "${fileDirname}",
+      "stdio": ["${fileDirname}/in.txt"]
     }
   ]
 }
