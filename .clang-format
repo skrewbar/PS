@@ -9,3 +9,4 @@ AllowShortLambdasOnASingleLine: All
 AllowShortLoopsOnASingleLine: true
 SpacesBeforeTrailingComments: 2
 BreakTemplateDeclarations: Yes
+SkipMacroDefinitionBody: true
